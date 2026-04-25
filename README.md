@@ -121,7 +121,13 @@ spec-driven-development-course/
 ├── 07-agent-skills/                ← Portable workflows
 ├── 08-capstone/                    ← Build PlayBook (full-stack, spec-first)
 │
-├── playbook-reference/             ← 🏆 Complete reference implementation of PlayBook
+├── playbook-starter/               ← 🚧 Starter template — scaffolding done, features for you to build
+│   ├── CONSTITUTION.md             ←    Partially filled — complete it before writing any code
+│   ├── prisma/schema.prisma        ←    Full data model already written
+│   ├── lib/                        ←    auth, api helpers, constants ready — db/ and actions/ empty
+│   └── specs/                      ←    Empty — you write these
+│
+├── playbook-reference/             ← 🏆 Complete reference implementation (answer key)
 │   ├── CONSTITUTION.md             ←    The founding document — read this first
 │   ├── specs/                      ←    All feature specs with [AUTO]/[MANUAL] tags
 │   ├── prisma/schema.prisma        ←    Full data model
@@ -142,7 +148,11 @@ spec-driven-development-course/
 
 ---
 
-## 🏆 Reference Implementation
+## 🚧 Starter Template + 🏆 Reference Implementation
+
+**[`playbook-starter/`](./playbook-starter/)** is your launchpad for the capstone. All infrastructure is set up — auth, DB, layout, lib helpers, shadcn/ui — but no features are implemented. You build each one spec-first.
+
+> **Setup:** `cd playbook-starter && npm install` → copy `.env.example` → fill in Supabase + Clerk credentials → `npm run db:push && npm run dev`
 
 **[`playbook-reference/`](./playbook-reference/)** is a complete, production-ready build of PlayBook — the app you build in the capstone — written entirely spec-first.
 
