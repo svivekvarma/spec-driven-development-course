@@ -143,6 +143,13 @@ spec-driven-development-course/
 │   ├── agent-skill.md              ← 🤖 Copy → fill in → use
 │   └── piv-checklist.md            ← ✅ Use for every feature
 │
+├── skills/                         ← ⚡ Ready-to-use agent skills (paste and run)
+│   ├── feature-spec-writer.md      ←    Interview → complete 7-section spec
+│   ├── ptiv-runner.md              ←    Plan → Test → Implement → Validate, end-to-end
+│   ├── reverse-spec.md             ←    Document legacy code before changing it
+│   ├── api-contract-audit.md       ←    Verify implementation matches spec before merging
+│   └── security-review.md         ←    Auth, injection, XSS, data exposure checks
+│
 └── prototypes/                     ← 🖼️ Static HTML previews (generated per feature, not committed)
 ```
 
@@ -183,6 +190,22 @@ Don't wait until you finish the course. These templates work on any project imme
 | 📋 Feature Spec | Before building any feature | [feature-spec.md](./templates/feature-spec.md) |
 | 🤖 Agent Skill | Automating a repeating workflow | [agent-skill.md](./templates/agent-skill.md) |
 | ✅ PTIV Checklist | Running any feature through Plan → Test → Implement → Validate | [piv-checklist.md](./templates/piv-checklist.md) |
+
+---
+
+## ⚡ Skills (Run These Anytime)
+
+Pre-built agent skills — copy the example prompt from any skill file and paste it into Claude Code, Copilot, or Cursor:
+
+| Skill | Use When | File |
+|-------|----------|------|
+| Feature Spec Writer | Starting any new feature | [skills/feature-spec-writer.md](./skills/feature-spec-writer.md) |
+| PTIV Cycle Runner | Implementing a fully specced feature | [skills/ptiv-runner.md](./skills/ptiv-runner.md) |
+| Reverse Spec | Documenting legacy code before changing it | [skills/reverse-spec.md](./skills/reverse-spec.md) |
+| API Contract Audit | Verifying implementation matches spec | [skills/api-contract-audit.md](./skills/api-contract-audit.md) |
+| Security Review | Checking auth, injection, and data exposure | [skills/security-review.md](./skills/security-review.md) |
+
+See [`skills/README.md`](./skills/README.md) for how to wire these into your workflow.
 
 ---
 

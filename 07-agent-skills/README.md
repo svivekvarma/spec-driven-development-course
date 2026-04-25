@@ -66,7 +66,9 @@ Optional modes for different contexts.
 
 ## PlayBook Skills Library 🏈
 
-Over the course of building PlayBook, you've accumulated these reusable skills:
+Over the course of building PlayBook, you've accumulated these reusable skills. They are available as ready-to-use files in the [`skills/`](../skills/) directory — see [`skills/README.md`](../skills/README.md) for how to run them.
+
+The inline versions below show the core structure. The full files include stop points, error handling, and variations.
 
 ---
 
