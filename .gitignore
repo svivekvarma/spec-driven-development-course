@@ -1,0 +1,25 @@
+# Claude Code local settings
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Prototypes are generated locally — not committed
+prototypes/
+
+# Node (for any capstone work done locally)
+node_modules/
+.env
+.env.local
+.env*.local
+
+# Build output
+.next/
+out/
+dist/
