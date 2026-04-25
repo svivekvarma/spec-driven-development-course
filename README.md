@@ -121,6 +121,16 @@ spec-driven-development-course/
 ├── 07-agent-skills/                ← Portable workflows
 ├── 08-capstone/                    ← Build PlayBook (full-stack, spec-first)
 │
+├── playbook-reference/             ← 🏆 Complete reference implementation of PlayBook
+│   ├── CONSTITUTION.md             ←    The founding document — read this first
+│   ├── specs/                      ←    All feature specs with [AUTO]/[MANUAL] tags
+│   ├── prisma/schema.prisma        ←    Full data model
+│   ├── app/api/v1/                 ←    REST API (teams, seasons, drills, roster)
+│   ├── app/(dashboard)/            ←    Website pages (Next.js App Router)
+│   ├── components/                 ←    All UI components
+│   ├── lib/                        ←    db/, actions/, auth, validations
+│   └── tests/                      ←    Vitest integration test suites
+│
 ├── templates/
 │   ├── constitution.md             ← 📜 Copy → fill in → use
 │   ├── feature-spec.md             ← 📋 Copy → fill in → use
@@ -129,6 +139,27 @@ spec-driven-development-course/
 │
 └── prototypes/                     ← 🖼️ Static HTML previews (generated per feature, not committed)
 ```
+
+---
+
+## 🏆 Reference Implementation
+
+**[`playbook-reference/`](./playbook-reference/)** is a complete, production-ready build of PlayBook — the app you build in the capstone — written entirely spec-first.
+
+Use it as an **answer key**: compare your implementation against it, unstick yourself when you're blocked, or fork it as a starting point for your own projects.
+
+| What's inside | Detail |
+|---------------|--------|
+| `CONSTITUTION.md` | The founding document — start here |
+| `specs/` | Feature specs with `[AUTO]`/`[MANUAL]` acceptance criteria |
+| `prisma/schema.prisma` | Full data model (Team, Season, Drill, Roster) |
+| `app/api/v1/` | REST API — teams, seasons, drills, roster (full CRUD + auth) |
+| `app/(dashboard)/` | Next.js website — dashboard, teams, seasons, drill list with filters |
+| `components/` | 33 components — sidebar, drill cards, filter bar, all Sheet forms |
+| `lib/` | db queries, server actions, Zod validations, auth helpers |
+| `tests/` | 5 Vitest test suites, 50+ cases covering auth, RBAC, validation |
+
+> **Setup:** `cd playbook-reference && npm install` → copy `.env.example` → fill in Supabase + Clerk credentials → `npm run db:push && npm run dev`
 
 ---
 
@@ -141,7 +172,7 @@ Don't wait until you finish the course. These templates work on any project imme
 | 📜 Constitution | Starting any new project | [constitution.md](./templates/constitution.md) |
 | 📋 Feature Spec | Before building any feature | [feature-spec.md](./templates/feature-spec.md) |
 | 🤖 Agent Skill | Automating a repeating workflow | [agent-skill.md](./templates/agent-skill.md) |
-| ✅ PIV Checklist | Running any feature through PIV | [piv-checklist.md](./templates/piv-checklist.md) |
+| ✅ PTIV Checklist | Running any feature through Plan → Test → Implement → Validate | [piv-checklist.md](./templates/piv-checklist.md) |
 
 ---
 
